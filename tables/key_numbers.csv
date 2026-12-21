@@ -1,0 +1,16 @@
+item,value
+rows,20070
+weeks,574
+disease names (raw),46
+renamed pairs merged,7
+disease names after merging,39
+HFMD last non-zero week,2018-W52
+HFMD zero weeks from 2019-W01,209
+Encephalitis last non-zero week,2016-W35
+"missing (disease, week) pairs",1
+Dengue 2020 (DF + DHF),35315
+diseases in normal-range test,18
+2020 below every year,10
+2020 within range,6
+2020 above every year,2
+groups changed by 53-week check,0

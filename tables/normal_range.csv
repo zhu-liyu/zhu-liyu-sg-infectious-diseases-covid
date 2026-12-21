@@ -1,0 +1,19 @@
+disease,average_2012_2019,min_2012_2019,max_2012_2019,cases_2020,group_2020,cases_2021,group_2021
+Acute Viral Hepatitis A,74.9,50,108,26,Below every year,19,Below every year
+Acute Viral Hepatitis E,72.2,37,112,47,Within range,46,Within range
+Acute Viral hepatitis B,63.2,35,104,41,Within range,18,Below every year
+Acute Viral hepatitis C,20.8,2,55,17,Within range,16,Within range
+Campylobacter enteritis,443.0,398,495,508,Above every year,684,Above every year
+Chikungunya,181.2,15,1059,12,Below every year,0,Below every year
+Dengue,11461.6,2776,22194,35315,Above every year,5264,Within range
+Legionellosis,23.6,15,38,16,Within range,14,Below every year
+Malaria,62.8,30,143,13,Below every year,2,Below every year
+Measles,82.6,34,153,12,Below every year,0,Below every year
+Melioidosis,43.4,31,65,38,Within range,55,Within range
+Mumps,491.1,422,540,284,Below every year,191,Below every year
+Paratyphoid,23.5,12,57,10,Below every year,3,Below every year
+Pertussis,55.8,17,108,11,Below every year,0,Below every year
+Pneumococcal Disease (invasive),144.9,130,163,44,Below every year,32,Below every year
+Rubella,24.8,2,64,1,Below every year,0,Below every year
+Salmonellosis(non-enteric fevers),1861.8,1499,2049,1603,Within range,1131,Below every year
+Typhoid,63.4,43,84,30,Below every year,17,Below every year

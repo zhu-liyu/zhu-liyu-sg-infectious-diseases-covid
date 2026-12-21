@@ -1,0 +1,4 @@
+disease,problem,last_nonzero_week,zero_weeks_from_2019,action
+HFMD,0 every week from 2019-W01 (no longer notifiable after 2019),2018-W52,209,excluded
+Encephalitis,0 every week after the last non-zero week,2016-W35,,excluded
+Measles,one week has no row: 2016-W37,,,kept; missing week left missing; 2016 total covers 51 weeks

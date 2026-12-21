@@ -1,0 +1,9 @@
+check,value
+rows,20070
+weeks,574
+disease names,46
+"repeated (week, disease) pairs",0
+case counts are integers,True
+negative case counts,0
+weeks in 2014,53
+weeks in 2020,53
