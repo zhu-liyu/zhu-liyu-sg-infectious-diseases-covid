@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zhu-liyu/sg-infectious-diseases-covid/blob/main/analysis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zhu-liyu/zhu-liyu-sg-infectious-diseases-covid/blob/main/analysis.ipynb)
 
 # Which Infectious Diseases Fell During Singapore's COVID-19 Measures?
 
